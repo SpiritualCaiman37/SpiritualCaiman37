@@ -1,16 +1,25 @@
-## Hi there 👋
+# Sup, I'm SpiritualCaiman37 🧪
 
-<!--
-**SpiritualCaiman37/SpiritualCaiman37** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Making bits behave. Graphics programmer.
 
-Here are some ideas to get you started:
+> Making bits behave. 💻
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Daily drivers
+
+- Go
+- Swift
+- Rust & WebAssembly
+- Python & Django
+- Ruby
+- TypeScript & Next.js
+- Perl
+
+### What I'm up to
+
+- 🔨 Building a parser for an obscure format
+- 🧪 Exploring Linux
+- 📍 Around Valencia
+
+### Languages
+
+- Conversational Indonesian
